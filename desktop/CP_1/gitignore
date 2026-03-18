@@ -1,0 +1,36 @@
+# Compilados
+*.class
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+*~
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.bak
+*.launch
+
+# Configurações específicas do Eclipse (opcional ignorar)
+.project
+.classpath
+.settings/
+
+# Maven
+target/
+
+# Gradle
+build/
+.gradle/
+
+# VS Code (caso use também)
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
